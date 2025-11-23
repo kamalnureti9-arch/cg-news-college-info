@@ -1,0 +1,1 @@
+# cg-news-college-info
